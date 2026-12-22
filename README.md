@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://kumarayush08740-rgb.github.io"><img height="40" src="https://img.shields.io/badge/Visit_my_portfolio_%E2%86%97-F97316?style=for-the-badge" alt="Visit my portfolio" /></a>
   <a href="https://linkedin.com/in/ayush-kumar-a804393ba"><img height="40" src="https://img.shields.io/badge/Connect_on_LinkedIn_%E2%86%97-2563EB?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.instagram.com/ayush_singh_parmar1"><img height="40" src="https://img.shields.io/badge/Follow_on_Instagram_%E2%86%97-9333EA?style=for-the-badge" alt="Follow on Instagram" /></a>
   <a href="mailto:kumarayush08740@gmail.com"><img height="40" src="https://img.shields.io/badge/Email_me_%E2%86%97-DB2777?style=for-the-badge" alt="Email me" /></a>
 </p>
 
