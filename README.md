@@ -1,53 +1,63 @@
-<div align="center">
+<a href="https://kumarayush08740-rgb.github.io"><img src="./assets/banner.png" width="100%" alt="Ayush Kumar, upGrad School of Technology, Bengaluru" /></a>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Ayush+Kumar;Open-source+contributor;Python+%C2%B7+TypeScript+%C2%B7+JavaScript" alt="Hi, I'm Ayush Kumar, open-source contributor" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=700&size=26&pause=900&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=Open-source+contributor;Student+at+upGrad+School+of+Technology;Targeting+GSoC+2027" alt="Open-source contributor, student at upGrad School of Technology, targeting GSoC 2027" />
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=githubpages&logoColor=white)](https://kumarayush08740-rgb.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/ayush-kumar-a804393ba)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarayush08740@gmail.com)
+<p align="center">
+  <a href="https://kumarayush08740-rgb.github.io"><img height="40" src="https://img.shields.io/badge/Visit_my_portfolio_%E2%86%97-F97316?style=for-the-badge" alt="Visit my portfolio" /></a>
+  <a href="https://linkedin.com/in/ayush-kumar-a804393ba"><img height="40" src="https://img.shields.io/badge/Connect_on_LinkedIn_%E2%86%97-2563EB?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:kumarayush08740@gmail.com"><img height="40" src="https://img.shields.io/badge/Email_me_%E2%86%97-DB2777?style=for-the-badge" alt="Email me" /></a>
+</p>
 
-</div>
+<h2>👨‍💻 About me</h2>
 
-## About
+<img align="right" width="360" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarayush08740-rgb&layout=compact&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&border_color=a78bfa" alt="Most used languages" />
 
-I contribute to open source, including through SWoC, and I'm working towards GSoC 2027.
+<ul>
+  <li>🎓 Student at <b>upGrad School of Technology, Bengaluru</b></li>
+  <li>🌱 Open-source contributor, including through SWoC</li>
+  <li>🎯 Working towards <b>GSoC 2027</b></li>
+  <li>🧠 Building a dementia-focused project for Smart India Hackathon (SIH)</li>
+  <li>🚀 Working on a startup idea</li>
+</ul>
 
-- Building a dementia-focused project for Smart India Hackathon (SIH)
-- Working on a startup idea
+<br clear="both" />
 
-## Open-source snapshot
+<h2>🛠️ Tools and technologies</h2>
 
-| Metric | Value |
-| --- | --- |
-| Rank (Batch B) | **#4 of 70** |
-| Score | 249 |
-| External PRs merged | **21** (of 32 raised, across 23 repositories) |
-| Contributions, last 12 months | 102 |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,git,github&theme=dark" alt="Python, TypeScript, JavaScript, HTML, CSS, Git, GitHub" />
+  <br />
+  <sub>Python · TypeScript · JavaScript · HTML · CSS · Git · GitHub CLI</sub>
+</p>
 
-<sub>Source: upGrad OSS Portal, December 2026.</sub>
+<h2>🏆 Open-source snapshot</h2>
 
-## Tech
+<p align="center">
+  <img height="32" src="https://img.shields.io/badge/Rank-%234_of_70-7C3AED?style=for-the-badge" alt="Rank 4 of 70" />
+  <img height="32" src="https://img.shields.io/badge/External_PRs_merged-21-DB2777?style=for-the-badge" alt="21 external PRs merged" />
+  <img height="32" src="https://img.shields.io/badge/Contributions_(12_months)-102-0891B2?style=for-the-badge" alt="102 contributions in 12 months" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub CLI](https://img.shields.io/badge/GitHub_CLI-181717?style=flat-square&logo=github&logoColor=white)
+<table align="center">
+  <tr><th>Metric</th><th>Value</th></tr>
+  <tr><td>Rank (Batch B)</td><td><b>#4 of 70</b></td></tr>
+  <tr><td>Score</td><td>249</td></tr>
+  <tr><td>External PRs merged</td><td><b>21</b> (of 32 raised, across 23 repositories)</td></tr>
+  <tr><td>Contributions, last 12 months</td><td>102</td></tr>
+</table>
 
-## GitHub stats
+<p align="center"><sub>Source: upGrad OSS Portal, December 2026.</sub></p>
 
-<div align="center">
+<h2>📊 GitHub stats</h2>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kumarayush08740-rgb&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&hide=stars,issues" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarayush08740-rgb&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=kumarayush08740-rgb&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kumarayush08740-rgb&show_icons=true&hide_rank=true&hide=stars,issues&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=a78bfa&border_color=a78bfa" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=kumarayush08740-rgb&background=0D1117&border=A78BFA&stroke=30363D&ring=A78BFA&fire=FB923C&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kumarayush08740-rgb/kumarayush08740-rgb/output/github-snake-dark.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kumarayush08740-rgb/kumarayush08740-rgb/output/github-snake.svg" />
+  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kumarayush08740-rgb/kumarayush08740-rgb/output/github-snake.svg" />
 </picture>
-
-</div>
