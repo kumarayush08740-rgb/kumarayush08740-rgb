@@ -7,8 +7,10 @@
   <a href="mailto:kumarayush08740@gmail.com"><img src="./assets/btn-email.svg" width="186" alt="Write to me"></a>
 </p>
 
+<!-- stats:start -->
 <p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 4 of 70 in Batch B, 21 pull requests merged, 32 raised across 23 repositories, 102 contributions in 12 months"></p>
-<p align="center"><sub>Batch B score 249. From the upGrad OSS Portal, December 2026.</sub></p>
+<p align="center"><sub>Batch B score 249. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 23 December 2026.</sub></p>
+<!-- stats:end -->
 
 <img src="./assets/h-merged.svg" height="52" alt="Things that got merged">
 
@@ -26,6 +28,35 @@
     <td valign="top">🔥 <a href="https://github.com/TheVicky1/Pact_OS/pull/933"><b>Pact_OS</b></a><br>Built saving up and redeeming streak freezes.</td>
   </tr>
 </table>
+
+<!-- prs:start -->
+<details>
+<summary>All 21 merged pull requests</summary>
+<ul>
+<li><a href="https://github.com/RushB-fr/freekiosk/pull/495">fix: apply screensaver brightness for web page and video styles</a> <sub>RushB-fr/freekiosk</sub></li>
+<li><a href="https://github.com/lingdojo/kana-dojo/pull/35998">content: add new common mistake</a> <sub>lingdojo/kana-dojo</sub></li>
+<li><a href="https://github.com/usekaneo/kaneo/pull/2422">fix(web): wrap create-account button text on invitation page</a> <sub>usekaneo/kaneo</sub></li>
+<li><a href="https://github.com/TheVicky1/Pact_OS/pull/933">feat(discipline): add streak freeze bank accrual and redemption</a> <sub>TheVicky1/Pact_OS</sub></li>
+<li><a href="https://github.com/memtomem/memtomem/pull/4215">cli: add help text to mm pinned options and mm config show --format</a> <sub>memtomem/memtomem</sub></li>
+<li><a href="https://github.com/memtomem/memtomem/pull/4209">test(web): add direct tests for _parse_skill_description</a> <sub>memtomem/memtomem</sub></li>
+<li><a href="https://github.com/fork-commit-merge/fork-commit-merge/pull/8855">feat(js): filter numbers greater than 10 and less than 20</a> <sub>fork-commit-merge/fork-commit-merge</sub></li>
+<li><a href="https://github.com/fork-commit-merge/fork-commit-merge/pull/8852">feat(css): implement 3D rotating card effect</a> <sub>fork-commit-merge/fork-commit-merge</sub></li>
+<li><a href="https://github.com/floor/material/pull/1888">test(conformance): cover DialogTokens.SupportingTextColor</a> <sub>floor/material</sub></li>
+<li><a href="https://github.com/floor/material/pull/1887">test(conformance): cover FloatingToolbarTokens.ContainerShape</a> <sub>floor/material</sub></li>
+<li><a href="https://github.com/floor/material/pull/1886">test(conformance): cover DateTodayContainerOutlineColor on datepicker</a> <sub>floor/material</sub></li>
+<li><a href="https://github.com/feimacode/open-design-agent-kit/pull/295">feat: add photobook-portrait-8x10 trim size</a> <sub>feimacode/open-design-agent-kit</sub></li>
+<li><a href="https://github.com/brekkylab/backlot/pull/1982">google_drive: permissions.get is served, and an anyone permission carries allowFileDiscovery without a mask</a> <sub>brekkylab/backlot</sub></li>
+<li><a href="https://github.com/UseKuriko/kuriko/pull/293">feat(analytics): support install timeZone in usage calculations</a> <sub>UseKuriko/kuriko</sub></li>
+<li><a href="https://github.com/TanbirRamim/open-source-radar/pull/945">docs(he): translate chapter 4 find an issue guide</a> <sub>TanbirRamim/open-source-radar</sub></li>
+<li><a href="https://github.com/TanbirRamim/open-source-radar/pull/933">docs(pl): translate chapter 7 communication guide</a> <sub>TanbirRamim/open-source-radar</sub></li>
+<li><a href="https://github.com/SrivarsanK/Glide/pull/185">feat(ast-writer): support flexWrap, overflow, and zIndex Tailwind class rules</a> <sub>SrivarsanK/Glide</sub></li>
+<li><a href="https://github.com/SrivarsanK/Glide/pull/184">feat(core): parse color(display-p3) and color(srgb-linear) in parseColor()</a> <sub>SrivarsanK/Glide</sub></li>
+<li><a href="https://github.com/Drix10/ai-resources/pull/200">feat(blog): add sources index helper and tests</a> <sub>Drix10/ai-resources</sub></li>
+<li><a href="https://github.com/Drix10/ai-resources/pull/199">feat(examples): add rising signals alert action</a> <sub>Drix10/ai-resources</sub></li>
+<li><a href="https://github.com/Avenx-JS/avenx-js/pull/2448">docs(changelog): document portal, suspense, defer, and export fixes</a> <sub>Avenx-JS/avenx-js</sub></li>
+</ul>
+</details>
+<!-- prs:end -->
 
 <img src="./assets/h-now.svg" height="52" alt="What I'm up to">
 

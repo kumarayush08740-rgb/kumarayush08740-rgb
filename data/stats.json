@@ -1,0 +1,139 @@
+{
+ "rank": 4,
+ "total": 70,
+ "batch": "B",
+ "score": 249,
+ "merged": 21,
+ "raised": 32,
+ "repos": 23,
+ "contributions": 102,
+ "prs": [
+  {
+   "repo": "RushB-fr/freekiosk",
+   "title": "fix: apply screensaver brightness for web page and video styles",
+   "url": "https://github.com/RushB-fr/freekiosk/pull/495",
+   "date": "2026-12-22"
+  },
+  {
+   "repo": "lingdojo/kana-dojo",
+   "title": "content: add new common mistake",
+   "url": "https://github.com/lingdojo/kana-dojo/pull/35998",
+   "date": "2026-12-21"
+  },
+  {
+   "repo": "usekaneo/kaneo",
+   "title": "fix(web): wrap create-account button text on invitation page",
+   "url": "https://github.com/usekaneo/kaneo/pull/2422",
+   "date": "2026-12-20"
+  },
+  {
+   "repo": "TheVicky1/Pact_OS",
+   "title": "feat(discipline): add streak freeze bank accrual and redemption",
+   "url": "https://github.com/TheVicky1/Pact_OS/pull/933",
+   "date": "2026-12-19"
+  },
+  {
+   "repo": "memtomem/memtomem",
+   "title": "cli: add help text to mm pinned options and mm config show --format",
+   "url": "https://github.com/memtomem/memtomem/pull/4215",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "memtomem/memtomem",
+   "title": "test(web): add direct tests for _parse_skill_description",
+   "url": "https://github.com/memtomem/memtomem/pull/4209",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "fork-commit-merge/fork-commit-merge",
+   "title": "feat(js): filter numbers greater than 10 and less than 20",
+   "url": "https://github.com/fork-commit-merge/fork-commit-merge/pull/8855",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "fork-commit-merge/fork-commit-merge",
+   "title": "feat(css): implement 3D rotating card effect",
+   "url": "https://github.com/fork-commit-merge/fork-commit-merge/pull/8852",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "floor/material",
+   "title": "test(conformance): cover DialogTokens.SupportingTextColor",
+   "url": "https://github.com/floor/material/pull/1888",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "floor/material",
+   "title": "test(conformance): cover FloatingToolbarTokens.ContainerShape",
+   "url": "https://github.com/floor/material/pull/1887",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "floor/material",
+   "title": "test(conformance): cover DateTodayContainerOutlineColor on datepicker",
+   "url": "https://github.com/floor/material/pull/1886",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "feimacode/open-design-agent-kit",
+   "title": "feat: add photobook-portrait-8x10 trim size",
+   "url": "https://github.com/feimacode/open-design-agent-kit/pull/295",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "brekkylab/backlot",
+   "title": "google_drive: permissions.get is served, and an anyone permission carries allowFileDiscovery without a mask",
+   "url": "https://github.com/brekkylab/backlot/pull/1982",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "UseKuriko/kuriko",
+   "title": "feat(analytics): support install timeZone in usage calculations",
+   "url": "https://github.com/UseKuriko/kuriko/pull/293",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "TanbirRamim/open-source-radar",
+   "title": "docs(he): translate chapter 4 find an issue guide",
+   "url": "https://github.com/TanbirRamim/open-source-radar/pull/945",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "TanbirRamim/open-source-radar",
+   "title": "docs(pl): translate chapter 7 communication guide",
+   "url": "https://github.com/TanbirRamim/open-source-radar/pull/933",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "SrivarsanK/Glide",
+   "title": "feat(ast-writer): support flexWrap, overflow, and zIndex Tailwind class rules",
+   "url": "https://github.com/SrivarsanK/Glide/pull/185",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "SrivarsanK/Glide",
+   "title": "feat(core): parse color(display-p3) and color(srgb-linear) in parseColor()",
+   "url": "https://github.com/SrivarsanK/Glide/pull/184",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "Drix10/ai-resources",
+   "title": "feat(blog): add sources index helper and tests",
+   "url": "https://github.com/Drix10/ai-resources/pull/200",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "Drix10/ai-resources",
+   "title": "feat(examples): add rising signals alert action",
+   "url": "https://github.com/Drix10/ai-resources/pull/199",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "Avenx-JS/avenx-js",
+   "title": "docs(changelog): document portal, suspense, defer, and export fixes",
+   "url": "https://github.com/Avenx-JS/avenx-js/pull/2448",
+   "date": "2026-12-17"
+  }
+ ],
+ "updated": "2026-12-23"
+}
