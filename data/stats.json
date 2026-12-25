@@ -1,12 +1,12 @@
 {
  "rank": 4,
- "total": 72,
+ "total": 73,
  "batch": "B",
  "score": 277,
  "merged": 23,
- "raised": 41,
- "repos": 30,
- "contributions": 139,
+ "raised": 40,
+ "repos": 29,
+ "contributions": 138,
  "prs": [
   {
    "repo": "msoedov/agentic_security",
