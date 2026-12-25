@@ -8,8 +8,8 @@
 </p>
 
 <!-- stats:start -->
-<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 5 of 70 in Batch B, 21 pull requests merged, 34 raised across 25 repositories, 124 contributions in 12 months"></p>
-<p align="center"><sub>Batch B score 249. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 24 December 2026.</sub></p>
+<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 4 of 70 in Batch B, 23 pull requests merged, 41 raised across 30 repositories, 139 contributions in 12 months"></p>
+<p align="center"><sub>Batch B score 277. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 25 December 2026.</sub></p>
 <!-- stats:end -->
 
 <img src="./assets/h-merged.svg" height="52" alt="Things that got merged">
@@ -31,8 +31,10 @@
 
 <!-- prs:start -->
 <details>
-<summary>All 21 merged pull requests</summary>
+<summary>All 23 merged pull requests</summary>
 <ul>
+<li><a href="https://github.com/msoedov/agentic_security/pull/657">chore(tests): group CLI unit tests into tests/unit/cli_tests/</a> <sub>msoedov/agentic_security</sub></li>
+<li><a href="https://github.com/msoedov/agentic_security/pull/655">fix(datasets): update Disaster-tweet-jailbreaking id to IDA-UNISA</a> <sub>msoedov/agentic_security</sub></li>
 <li><a href="https://github.com/RushB-fr/freekiosk/pull/495">fix: apply screensaver brightness for web page and video styles</a> <sub>RushB-fr/freekiosk</sub></li>
 <li><a href="https://github.com/lingdojo/kana-dojo/pull/35998">content: add new common mistake</a> <sub>lingdojo/kana-dojo</sub></li>
 <li><a href="https://github.com/usekaneo/kaneo/pull/2422">fix(web): wrap create-account button text on invitation page</a> <sub>usekaneo/kaneo</sub></li>

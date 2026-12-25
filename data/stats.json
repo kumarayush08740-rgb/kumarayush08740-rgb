@@ -1,13 +1,25 @@
 {
- "rank": 5,
+ "rank": 4,
  "total": 70,
  "batch": "B",
- "score": 249,
- "merged": 21,
- "raised": 34,
- "repos": 25,
- "contributions": 124,
+ "score": 277,
+ "merged": 23,
+ "raised": 41,
+ "repos": 30,
+ "contributions": 139,
  "prs": [
+  {
+   "repo": "msoedov/agentic_security",
+   "title": "chore(tests): group CLI unit tests into tests/unit/cli_tests/",
+   "url": "https://github.com/msoedov/agentic_security/pull/657",
+   "date": "2026-12-24"
+  },
+  {
+   "repo": "msoedov/agentic_security",
+   "title": "fix(datasets): update Disaster-tweet-jailbreaking id to IDA-UNISA",
+   "url": "https://github.com/msoedov/agentic_security/pull/655",
+   "date": "2026-12-24"
+  },
   {
    "repo": "RushB-fr/freekiosk",
    "title": "fix: apply screensaver brightness for web page and video styles",
@@ -135,5 +147,5 @@
    "date": "2026-12-17"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
