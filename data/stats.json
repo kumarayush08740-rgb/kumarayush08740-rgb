@@ -1,13 +1,25 @@
 {
- "rank": 4,
+ "rank": 5,
  "total": 73,
  "batch": "B",
  "score": 288,
  "merged": 24,
- "raised": 44,
- "repos": 31,
- "contributions": 146,
+ "raised": 45,
+ "repos": 32,
+ "contributions": 147,
  "prs": [
+  {
+   "repo": "lrvx/lrvx",
+   "title": "fix(node): report all tried native addon paths and attach cause",
+   "url": "https://github.com/lrvx/lrvx/pull/821",
+   "date": "2026-12-26"
+  },
+  {
+   "repo": "TanbirRamim/open-source-radar",
+   "title": "docs: add Your second PR here section to CONTRIBUTING.md",
+   "url": "https://github.com/TanbirRamim/open-source-radar/pull/1042",
+   "date": "2026-12-26"
+  },
   {
    "repo": "OWASP/DockSec",
    "title": "docs: merge exploit-chains into website/docs and fix severities",
