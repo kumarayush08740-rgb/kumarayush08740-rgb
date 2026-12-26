@@ -1,13 +1,25 @@
 {
- "rank": 5,
- "total": 73,
+ "rank": 3,
+ "total": 75,
  "batch": "B",
- "score": 288,
- "merged": 24,
- "raised": 45,
- "repos": 32,
- "contributions": 147,
+ "score": 341,
+ "merged": 28,
+ "raised": 47,
+ "repos": 33,
+ "contributions": 155,
  "prs": [
+  {
+   "repo": "nikhilb2/simple-invoicing-free-gst-billing-software",
+   "title": "fix(frontend): avoid flashing 'business name not set' while loading",
+   "url": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1927",
+   "date": "2026-12-26"
+  },
+  {
+   "repo": "msoedov/agentic_security",
+   "title": "docs: show expected FAIL output for mock quickstart",
+   "url": "https://github.com/msoedov/agentic_security/pull/656",
+   "date": "2026-12-26"
+  },
   {
    "repo": "lrvx/lrvx",
    "title": "fix(node): report all tried native addon paths and attach cause",

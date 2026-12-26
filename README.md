@@ -8,8 +8,8 @@
 </p>
 
 <!-- stats:start -->
-<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 5 of 73 in Batch B, 24 pull requests merged, 45 raised across 32 repositories, 147 contributions in 12 months"></p>
-<p align="center"><sub>Batch B score 288. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 26 December 2026.</sub></p>
+<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 3 of 75 in Batch B, 28 pull requests merged, 47 raised across 33 repositories, 155 contributions in 12 months"></p>
+<p align="center"><sub>Batch B score 341. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 26 December 2026.</sub></p>
 <!-- stats:end -->
 
 <img src="./assets/h-merged.svg" height="52" alt="Things that got merged">
@@ -31,8 +31,10 @@
 
 <!-- prs:start -->
 <details>
-<summary>All 26 merged pull requests</summary>
+<summary>All 28 merged pull requests</summary>
 <ul>
+<li><a href="https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1927">fix(frontend): avoid flashing &#x27;business name not set&#x27; while loading</a> <sub>nikhilb2/simple-invoicing-free-gst-billing-software</sub></li>
+<li><a href="https://github.com/msoedov/agentic_security/pull/656">docs: show expected FAIL output for mock quickstart</a> <sub>msoedov/agentic_security</sub></li>
 <li><a href="https://github.com/lrvx/lrvx/pull/821">fix(node): report all tried native addon paths and attach cause</a> <sub>lrvx/lrvx</sub></li>
 <li><a href="https://github.com/TanbirRamim/open-source-radar/pull/1042">docs: add Your second PR here section to CONTRIBUTING.md</a> <sub>TanbirRamim/open-source-radar</sub></li>
 <li><a href="https://github.com/OWASP/DockSec/pull/329">docs: merge exploit-chains into website/docs and fix severities</a> <sub>OWASP/DockSec</sub></li>
