@@ -8,8 +8,8 @@
 </p>
 
 <!-- stats:start -->
-<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 4 of 73 in Batch B, 23 pull requests merged, 40 raised across 29 repositories, 138 contributions in 12 months"></p>
-<p align="center"><sub>Batch B score 277. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 25 December 2026.</sub></p>
+<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 4 of 73 in Batch B, 24 pull requests merged, 44 raised across 31 repositories, 146 contributions in 12 months"></p>
+<p align="center"><sub>Batch B score 288. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 26 December 2026.</sub></p>
 <!-- stats:end -->
 
 <img src="./assets/h-merged.svg" height="52" alt="Things that got merged">
@@ -31,8 +31,9 @@
 
 <!-- prs:start -->
 <details>
-<summary>All 23 merged pull requests</summary>
+<summary>All 24 merged pull requests</summary>
 <ul>
+<li><a href="https://github.com/OWASP/DockSec/pull/329">docs: merge exploit-chains into website/docs and fix severities</a> <sub>OWASP/DockSec</sub></li>
 <li><a href="https://github.com/msoedov/agentic_security/pull/657">chore(tests): group CLI unit tests into tests/unit/cli_tests/</a> <sub>msoedov/agentic_security</sub></li>
 <li><a href="https://github.com/msoedov/agentic_security/pull/655">fix(datasets): update Disaster-tweet-jailbreaking id to IDA-UNISA</a> <sub>msoedov/agentic_security</sub></li>
 <li><a href="https://github.com/RushB-fr/freekiosk/pull/495">fix: apply screensaver brightness for web page and video styles</a> <sub>RushB-fr/freekiosk</sub></li>

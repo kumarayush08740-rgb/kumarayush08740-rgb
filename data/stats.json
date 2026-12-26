@@ -2,12 +2,18 @@
  "rank": 4,
  "total": 73,
  "batch": "B",
- "score": 277,
- "merged": 23,
- "raised": 40,
- "repos": 29,
- "contributions": 138,
+ "score": 288,
+ "merged": 24,
+ "raised": 44,
+ "repos": 31,
+ "contributions": 146,
  "prs": [
+  {
+   "repo": "OWASP/DockSec",
+   "title": "docs: merge exploit-chains into website/docs and fix severities",
+   "url": "https://github.com/OWASP/DockSec/pull/329",
+   "date": "2026-12-25"
+  },
   {
    "repo": "msoedov/agentic_security",
    "title": "chore(tests): group CLI unit tests into tests/unit/cli_tests/",
@@ -147,5 +153,5 @@
    "date": "2026-12-17"
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
