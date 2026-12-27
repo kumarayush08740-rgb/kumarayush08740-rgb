@@ -2,11 +2,11 @@
  "rank": 4,
  "total": 76,
  "batch": "B",
- "score": 349,
- "merged": 29,
+ "score": 353,
+ "merged": 30,
  "raised": 50,
  "repos": 36,
- "contributions": 162,
+ "contributions": 163,
  "prs": [
   {
    "repo": "ozkanerbatuhan/whisperkey",
