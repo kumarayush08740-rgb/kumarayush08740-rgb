@@ -1,6 +1,6 @@
 {
  "rank": 4,
- "total": 75,
+ "total": 76,
  "batch": "B",
  "score": 349,
  "merged": 29,
@@ -8,6 +8,12 @@
  "repos": 36,
  "contributions": 162,
  "prs": [
+  {
+   "repo": "ozkanerbatuhan/whisperkey",
+   "title": "fix(reading): drop Obsidian embeds and %%comments%%",
+   "url": "https://github.com/ozkanerbatuhan/whisperkey/pull/320",
+   "date": "2026-12-27"
+  },
   {
    "repo": "openslop/openslop",
    "title": "feat(agent): add cancel_generation tool",

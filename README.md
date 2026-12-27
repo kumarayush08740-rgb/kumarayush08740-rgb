@@ -8,7 +8,7 @@
 </p>
 
 <!-- stats:start -->
-<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 4 of 75 in Batch B, 29 pull requests merged, 50 raised across 36 repositories, 162 contributions in 12 months"></p>
+<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 4 of 76 in Batch B, 29 pull requests merged, 50 raised across 36 repositories, 162 contributions in 12 months"></p>
 <p align="center"><sub>Batch B score 349. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 27 December 2026.</sub></p>
 <!-- stats:end -->
 
@@ -31,8 +31,9 @@
 
 <!-- prs:start -->
 <details>
-<summary>All 29 merged pull requests</summary>
+<summary>All 30 merged pull requests</summary>
 <ul>
+<li><a href="https://github.com/ozkanerbatuhan/whisperkey/pull/320">fix(reading): drop Obsidian embeds and %%comments%%</a> <sub>ozkanerbatuhan/whisperkey</sub></li>
 <li><a href="https://github.com/openslop/openslop/pull/1895">feat(agent): add cancel_generation tool</a> <sub>openslop/openslop</sub></li>
 <li><a href="https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1927">fix(frontend): avoid flashing &#x27;business name not set&#x27; while loading</a> <sub>nikhilb2/simple-invoicing-free-gst-billing-software</sub></li>
 <li><a href="https://github.com/msoedov/agentic_security/pull/656">docs: show expected FAIL output for mock quickstart</a> <sub>msoedov/agentic_security</sub></li>
