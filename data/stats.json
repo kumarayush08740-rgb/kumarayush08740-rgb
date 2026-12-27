@@ -1,13 +1,19 @@
 {
- "rank": 3,
+ "rank": 4,
  "total": 75,
  "batch": "B",
- "score": 341,
- "merged": 28,
- "raised": 47,
- "repos": 33,
- "contributions": 155,
+ "score": 349,
+ "merged": 29,
+ "raised": 50,
+ "repos": 36,
+ "contributions": 162,
  "prs": [
+  {
+   "repo": "openslop/openslop",
+   "title": "feat(agent): add cancel_generation tool",
+   "url": "https://github.com/openslop/openslop/pull/1895",
+   "date": "2026-12-27"
+  },
   {
    "repo": "nikhilb2/simple-invoicing-free-gst-billing-software",
    "title": "fix(frontend): avoid flashing 'business name not set' while loading",
@@ -177,5 +183,5 @@
    "date": "2026-12-17"
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
