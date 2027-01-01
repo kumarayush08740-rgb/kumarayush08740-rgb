@@ -8,7 +8,7 @@
 </p>
 
 <!-- stats:start -->
-<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 5 of 77 in Batch B, 33 pull requests merged, 53 raised across 37 repositories, 173 contributions in 12 months"></p>
+<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 5 of 78 in Batch B, 33 pull requests merged, 53 raised across 37 repositories, 173 contributions in 12 months"></p>
 <p align="center"><sub>Batch B score 381. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 01 January 2027.</sub></p>
 <!-- stats:end -->
 
