@@ -1,13 +1,31 @@
 {
- "rank": 4,
- "total": 76,
+ "rank": 5,
+ "total": 77,
  "batch": "B",
- "score": 353,
- "merged": 30,
- "raised": 50,
- "repos": 36,
- "contributions": 163,
+ "score": 381,
+ "merged": 33,
+ "raised": 53,
+ "repos": 37,
+ "contributions": 173,
  "prs": [
+  {
+   "repo": "lrvx/lrvx",
+   "title": "fix(scripts): fix runner lifecycle and pagination in backfill_to_tape",
+   "url": "https://github.com/lrvx/lrvx/pull/1032",
+   "date": "2026-12-30"
+  },
+  {
+   "repo": "Dangalcan/shoal",
+   "title": "fix(marketplace): use color-mix for category badge and icon tint",
+   "url": "https://github.com/Dangalcan/shoal/pull/230",
+   "date": "2026-12-30"
+  },
+  {
+   "repo": "DhanushNehru/CustomCodeEditor",
+   "title": "fix(a11y): add focus ring, aria-labels, and polite live output region",
+   "url": "https://github.com/DhanushNehru/CustomCodeEditor/pull/260",
+   "date": "2026-12-28"
+  },
   {
    "repo": "ozkanerbatuhan/whisperkey",
    "title": "fix(reading): drop Obsidian embeds and %%comments%%",
@@ -189,5 +207,5 @@
    "date": "2026-12-17"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2027-01-01"
 }

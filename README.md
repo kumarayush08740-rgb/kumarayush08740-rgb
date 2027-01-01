@@ -8,8 +8,8 @@
 </p>
 
 <!-- stats:start -->
-<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 4 of 76 in Batch B, 30 pull requests merged, 50 raised across 36 repositories, 163 contributions in 12 months"></p>
-<p align="center"><sub>Batch B score 353. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 27 December 2026.</sub></p>
+<p align="center"><img src="./assets/numbers.svg" width="100%" alt="Rank 5 of 77 in Batch B, 33 pull requests merged, 53 raised across 37 repositories, 173 contributions in 12 months"></p>
+<p align="center"><sub>Batch B score 381. Updated automatically from the <a href="https://upgrad-oss-portal.vercel.app/students/kumarayush08740-rgb">upGrad OSS Portal</a> (<a href="https://upgrad-oss-portal.vercel.app/leaderboard">leaderboard</a>), last change 01 January 2027.</sub></p>
 <!-- stats:end -->
 
 <img src="./assets/h-merged.svg" height="52" alt="Things that got merged">
@@ -31,8 +31,11 @@
 
 <!-- prs:start -->
 <details>
-<summary>All 30 merged pull requests</summary>
+<summary>All 33 merged pull requests</summary>
 <ul>
+<li><a href="https://github.com/lrvx/lrvx/pull/1032">fix(scripts): fix runner lifecycle and pagination in backfill_to_tape</a> <sub>lrvx/lrvx</sub></li>
+<li><a href="https://github.com/Dangalcan/shoal/pull/230">fix(marketplace): use color-mix for category badge and icon tint</a> <sub>Dangalcan/shoal</sub></li>
+<li><a href="https://github.com/DhanushNehru/CustomCodeEditor/pull/260">fix(a11y): add focus ring, aria-labels, and polite live output region</a> <sub>DhanushNehru/CustomCodeEditor</sub></li>
 <li><a href="https://github.com/ozkanerbatuhan/whisperkey/pull/320">fix(reading): drop Obsidian embeds and %%comments%%</a> <sub>ozkanerbatuhan/whisperkey</sub></li>
 <li><a href="https://github.com/openslop/openslop/pull/1895">feat(agent): add cancel_generation tool</a> <sub>openslop/openslop</sub></li>
 <li><a href="https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1927">fix(frontend): avoid flashing &#x27;business name not set&#x27; while loading</a> <sub>nikhilb2/simple-invoicing-free-gst-billing-software</sub></li>
